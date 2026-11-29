@@ -46,3 +46,7 @@ results/
 wandb/
 mlruns/
 
+
+# PropVTON shared handoff (keep locally, don't commit)
+deliverables/PropVTON_Shared_Handoff/
+deliverables/PropVTON_Shared_Handoff.zip
